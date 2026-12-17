@@ -5,14 +5,14 @@
 
 int main() {
 	FILE* in;
-	setlocale(LC_ALL, "RUS");
+	setlocale(LC_ALL, ".UTB8");
 	double a;
 	double sum = 0.0; 
 	double avg;
 	int n = 0;
 	in = fopen("temp.txt", "r");
 	if (in == NULL) {
-		printf("Не удалось открыть файл");
+		printf("ГЌГҐ ГіГ¤Г Г«Г®Г±Гј Г®ГІГЄГ°Г»ГІГј ГґГ Г©Г«");
 		return 1;
 	}
 
@@ -23,7 +23,7 @@ int main() {
 	fclose(in);
 
 	avg = sum / n;
-	printf("Количество чисел в файле =  %d\n", n);
-	printf("%Сумма чисел в файле = %.2f\n", sum);
-	printf("%Среднее арифметическое чисел в файле = %.2f\n", avg);
+	printf("ГЉГ®Г«ГЁГ·ГҐГ±ГІГўГ® Г·ГЁГ±ГҐГ« Гў ГґГ Г©Г«ГҐ =  %d\n", n);
+	printf("%Г‘ГіГ¬Г¬Г  Г·ГЁГ±ГҐГ« Гў ГґГ Г©Г«ГҐ = %.2f\n", sum);
+	printf("%Г‘Г°ГҐГ¤Г­ГҐГҐ Г Г°ГЁГґГ¬ГҐГІГЁГ·ГҐГ±ГЄГ®ГҐ Г·ГЁГ±ГҐГ« Гў ГґГ Г©Г«ГҐ = %.2f\n", avg);
 }
