@@ -5,7 +5,7 @@
 
 int main() {
 	FILE* in;
-	setlocale(LC_ALL, ".UTB8");
+	setlocale(LC_ALL, ".UTF8");
 	double a;
 	double sum = 0.0; 
 	double avg;
