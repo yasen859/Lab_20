@@ -22,11 +22,9 @@ int main(void)
     *q++ = 'a';
     *q++ = 'l';
     *q++ = 'f';
-    while ((*q++ = *p++) != 0)
-        ;
-
+    while (*q++ = *p++){
     g = fopen(out, "w");
-
+    }
     while (fscanf(f, "%lf", &x) == 1) {
         if (x > 100)
             x /= 2;
